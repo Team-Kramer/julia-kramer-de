@@ -254,7 +254,7 @@
 	.energy-option { display: grid; min-height: 4.2rem; place-items: center; border: 1px solid var(--color-border-strong); border-radius: 0.5rem; background: var(--color-bg-elevated); cursor: pointer; padding: 0.35rem; text-align: center; }
 	.energy-option input { position: absolute; opacity: 0; }
 	.energy-option span { color: var(--color-primary); font-size: 1.15rem; font-weight: 700; }
-	.energy-option small { color: var(--color-text-subtle); font-size: 0.65rem; line-height: 1.1; }
+	.energy-option small { color: var(--color-text-subtle); font-size: 0.75rem; line-height: 1.1; }
 	.energy-option:has(input:focus-visible) { outline: 3px solid var(--color-accent); outline-offset: 3px; }
 	.energy-selected { border-color: var(--color-primary); background: var(--color-primary-soft); }
 	.form-actions { margin-top: 1.5rem; }
@@ -291,7 +291,7 @@
 	@media (max-width: 480px) {
 		.energy-scale { gap: 0.2rem; }
 		.energy-option { min-height: 3.8rem; }
-		.energy-option small { font-size: 0.58rem; }
+		.energy-option small { font-size: 0.7rem; }
 		.day-entry-top { align-items: flex-start; flex-direction: column; }
 	}
 </style>
